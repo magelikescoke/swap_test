@@ -1,6 +1,6 @@
 import { Rule, RuleType, getSchema } from '@midwayjs/validate';
 
-export class Redis {
+export class RedisClient {
   @Rule(RuleType.string().required())
   host!: string;
 
@@ -12,6 +12,11 @@ export class Redis {
 
   @Rule(RuleType.number().required())
   db!: number;
+}
+
+export class Redis {
+  @Rule(getSchema(RedisClient).required())
+  client!: RedisClient;
 }
 
 class MongooseOptions {

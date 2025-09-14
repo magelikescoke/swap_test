@@ -1,6 +1,6 @@
 import { Rule, RuleType, getSchema } from '@midwayjs/validate';
 
-import { AWS, KOAConfig, Redis } from './config.base.dto';
+import { KOAConfig, Redis } from './config.base.dto';
 
 export enum RUNTIME_ENV_MAP {
   LOCAL = 'local',
@@ -13,8 +13,8 @@ export class ServerEnv {
   @Rule(getSchema(Redis).required())
   redis: Redis;
 
-  @Rule(getSchema(AWS).required())
-  aws!: AWS;
+  // @Rule(getSchema(AWS).required())
+  // aws!: AWS;
 
   @Rule(RuleType.string().required())
   NODE_ENV: RUNTIME_ENV_MAP;

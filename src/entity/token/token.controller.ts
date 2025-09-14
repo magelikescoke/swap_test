@@ -1,24 +1,34 @@
-import { Controller, Get, Inject } from '@midwayjs/core';
+import { Body, Controller, Get, Inject, Post, Query } from '@midwayjs/core';
 import { Context } from '@midwayjs/koa';
 
+import {
+  GetQuoteDto,
+  GetTokenListDto,
+  QuoteResponseDto,
+  SwapExecuteDTO,
+} from './token.dto';
 import { TokenService } from './token.service';
 
 @Controller('/token')
-export class UserController {
+export class TokenController {
   @Inject()
   ctx: Context;
 
   @Inject()
-  service: TokenService;
+  tokenService: TokenService;
 
   @Get('/')
-  async getList() {
-    return this.service.getNetworks();
+  async getTokenList(@Query() query: GetTokenListDto) {
+    return this.tokenService.getTokenList(query);
   }
 
-  @Get('/:name')
-  async get() {
-    // const { name } = this.ctx.params;
-    return this.service.getToken();
+  @Get('/quote')
+  async getQuote(@Query() query: GetQuoteDto): Promise<QuoteResponseDto> {
+    return this.tokenService.getQuote(query);
+  }
+
+  @Post('/swap')
+  async executeSwap(@Body() dto: SwapExecuteDTO) {
+    return this.tokenService.executeSwap(dto);
   }
 }

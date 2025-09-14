@@ -1435,6 +1435,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@midwayjs/axios@npm:^3.20.11":
+  version: 3.20.11
+  resolution: "@midwayjs/axios@npm:3.20.11"
+  dependencies:
+    axios: "npm:1.8.4"
+  checksum: f95b104a31df2fb9acaf0e380f3f42c64e1f0731d86b9eddc8d32f0b08ffea308ea9f5c19b1d5fc42a243ee2b12f6ed80ba0b01d6908d79a7e2afeef1b28979a
+  languageName: node
+  linkType: hard
+
 "@midwayjs/bootstrap@npm:^3.12.5":
   version: 3.13.0
   resolution: "@midwayjs/bootstrap@npm:3.13.0"
@@ -1874,6 +1883,7 @@ __metadata:
     "@aws-sdk/client-cloudwatch-logs": "npm:^3.454.0"
     "@aws-sdk/client-secrets-manager": "npm:^3.454.0"
     "@faker-js/faker": "npm:^8.3.1"
+    "@midwayjs/axios": "npm:^3.20.11"
     "@midwayjs/bootstrap": "npm:^3.12.5"
     "@midwayjs/bull": "npm:3"
     "@midwayjs/cli": "npm:^2.1.1"
@@ -1888,11 +1898,13 @@ __metadata:
     "@midwayjs/redis": "npm:3"
     "@midwayjs/validate": "npm:3"
     "@typegoose/typegoose": "npm:^11.7.1"
+    "@types/bluebird": "npm:^3"
     "@types/jest": "npm:^29.5.9"
     "@types/koa": "npm:^2.13.12"
     "@types/lodash": "npm:^4.14.202"
     "@types/mongoose-delete": "npm:^1.0.3"
     "@types/node": "npm:14"
+    bluebird: "npm:^3.7.2"
     cross-env: "npm:^7.0.3"
     dotenv: "npm:^16.3.1"
     eslint-plugin-import: "npm:^2.29.0"
@@ -2528,6 +2540,13 @@ __metadata:
   dependencies:
     "@babel/types": "npm:^7.20.7"
   checksum: e76cb4974c7740fd61311152dc497e7b05c1c46ba554aab875544ab0a7457f343cafcad34ba8fb2ff543ab0e012ef2d3fa0c13f1a4e9a4cd9c4c703c7a2a8d62
+  languageName: node
+  linkType: hard
+
+"@types/bluebird@npm:^3":
+  version: 3.5.42
+  resolution: "@types/bluebird@npm:3.5.42"
+  checksum: ce752a5e277bbc0cdee3dee9c875ac093d1331905a8a5175665ccb8cb76b7b95a84836f92bc46076c2fd1e384a107866893eeeb20f6fb33427482663879faf93
   languageName: node
   linkType: hard
 
@@ -3407,6 +3426,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"axios@npm:1.8.4":
+  version: 1.8.4
+  resolution: "axios@npm:1.8.4"
+  dependencies:
+    follow-redirects: "npm:^1.15.6"
+    form-data: "npm:^4.0.0"
+    proxy-from-env: "npm:^1.1.0"
+  checksum: 450993c2ba975ffccaf0d480b68839a3b2435a5469a71fa2fb0b8a55cdb2c2ae47e609360b9c1e2b2534b73dfd69e2733a1cf9f8215bee0bcd729b72f801b0ce
+  languageName: node
+  linkType: hard
+
 "babel-jest@npm:^29.7.0":
   version: 29.7.0
   resolution: "babel-jest@npm:29.7.0"
@@ -3511,6 +3541,13 @@ __metadata:
     readable-stream: "npm:^2.3.5"
     safe-buffer: "npm:^5.1.1"
   checksum: ee6478864d3b1295614f269f3fbabeb2362a2f2fc7f8dc2f6c1f944a278d84e0572ecefd6d0b0736d7418763f98dc3b2738253191ea9e98e4b08de211cfac0a6
+  languageName: node
+  linkType: hard
+
+"bluebird@npm:^3.7.2":
+  version: 3.7.2
+  resolution: "bluebird@npm:3.7.2"
+  checksum: 680de03adc54ff925eaa6c7bb9a47a0690e8b5de60f4792604aae8ed618c65e6b63a7893b57ca924beaf53eee69c5af4f8314148c08124c550fe1df1add897d2
   languageName: node
   linkType: hard
 
@@ -5377,6 +5414,16 @@ __metadata:
   version: 1.1.0
   resolution: "fn.name@npm:1.1.0"
   checksum: 8ad62aa2d4f0b2a76d09dba36cfec61c540c13a0fd72e5d94164e430f987a7ce6a743112bbeb14877c810ef500d1f73d7f56e76d029d2e3413f20d79e3460a9a
+  languageName: node
+  linkType: hard
+
+"follow-redirects@npm:^1.15.6":
+  version: 1.15.11
+  resolution: "follow-redirects@npm:1.15.11"
+  peerDependenciesMeta:
+    debug:
+      optional: true
+  checksum: d301f430542520a54058d4aeeb453233c564aaccac835d29d15e050beb33f339ad67d9bddbce01739c5dc46a6716dbe3d9d0d5134b1ca203effa11a7ef092343
   languageName: node
   linkType: hard
 
@@ -8713,6 +8760,13 @@ __metadata:
     kleur: "npm:^3.0.3"
     sisteransi: "npm:^1.0.5"
   checksum: 16f1ac2977b19fe2cf53f8411cc98db7a3c8b115c479b2ca5c82b5527cd937aa405fa04f9a5960abeb9daef53191b53b4d13e35c1f5d50e8718c76917c5f1ea4
+  languageName: node
+  linkType: hard
+
+"proxy-from-env@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "proxy-from-env@npm:1.1.0"
+  checksum: fe7dd8b1bdbbbea18d1459107729c3e4a2243ca870d26d34c2c1bcd3e4425b7bcc5112362df2d93cc7fb9746f6142b5e272fd1cc5c86ddf8580175186f6ad42b
   languageName: node
   linkType: hard
 
