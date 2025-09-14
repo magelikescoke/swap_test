@@ -3,9 +3,9 @@
 import localeConfig from '../locales';
 
 const getRedisConfig = (db = 0, options: Record<string, unknown> = {}) => ({
-  host: process.env.REDIS_HOST,
-  port: parseInt(process.env.REDIS_PORT, 10),
-  password: process.env.REDIS_PWD,
+  host: '127.0.0.1',
+  port: parseInt('6379', 10),
+  password: '',
   db,
   ...options,
 });
@@ -15,8 +15,8 @@ const getRedisConfig = (db = 0, options: Record<string, unknown> = {}) => ({
 */
 export default {
   koa: {
-    port: Number(process.env.PORT),
-    globalPrefix: process.env.GLOBAL_PREFIX,
+    port: 7001,
+    globalPrefix: 'v1',
   },
   midwayLogger: {
     default: {
@@ -24,11 +24,13 @@ export default {
       enableConsole: false,
     },
   },
-  redis: getRedisConfig(parseInt(process.env.REDIS_DB, 10)),
+  redis: {
+    client: getRedisConfig(parseInt('0', 10)),
+  },
   mongoose: {
     dataSource: {
       default: {
-        uri: process.env.MONGODB_URI,
+        uri: 'mongodb://127.0.0.1:27017/swap',
         options: {
           user: process.env.MONGODB_USER,
           pass: process.env.MONGODB_PASSWORD,
@@ -37,12 +39,12 @@ export default {
     },
   },
   NODE_ENV: process.env.NODE_ENV,
-  aws: {
-    awsAccessKeyId: process.env.AWS_ACCESS_KEY_ID,
-    awsSecretKey: process.env.AWS_SECRET_KEY,
-    awsRegion: process.env.AWS_REGION,
-  },
-  keys: process.env.COOKIE_SIGN_KEY,
+  // aws: {
+  //   awsAccessKeyId: process.env.AWS_ACCESS_KEY_ID,
+  //   awsSecretKey: process.env.AWS_SECRET_KEY,
+  //   awsRegion: process.env.AWS_REGION,
+  // },
+  keys: 'process.env.COOKIE_SIGN_KEY',
   i18n: {
     defaultLocale: 'en-us',
     localeTable: localeConfig,

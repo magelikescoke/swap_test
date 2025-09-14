@@ -28,8 +28,8 @@ const UserSchema = new Schema<User>(
     },
   },
   {
-    collection: 'User',// 表名统一使用 PascalCase; 表名，列名，索引名所有名字都使用单数
-    timestamps: true
+    collection: 'User', // 表名统一使用 PascalCase; 表名，列名，索引名所有名字都使用单数
+    timestamps: true,
   }
 );
 

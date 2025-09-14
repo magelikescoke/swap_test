@@ -3,6 +3,7 @@ import './init';
 import { hostname } from 'os';
 import path, { join } from 'path';
 
+import * as axios from '@midwayjs/axios';
 import {
   App,
   Config,
@@ -32,6 +33,7 @@ import { registerModel } from './utils/register-model';
     koa,
     validate,
     i18n,
+    axios,
     redis,
     mongoose,
     {
